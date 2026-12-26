@@ -203,48 +203,6 @@ Save the generated figures in the `plots/` directory. The following filenames ar
 
 > Add the actual generated plot images to `plots/` and keep the filenames consistent with the links below if you want them to appear directly in this README.
 
-### Plot Gallery
-
-<div align="center">
-
-**EDA — Class Balance**
-
-<img src="plots/eda_class_balance.png" alt="Exploratory data analysis and class balance" width="85%">
-
-**Activation Function Comparison**
-
-<img src="plots/activation_comparison.png" alt="Activation function comparison" width="85%">
-
-**Weight Initialisation — Convergence**
-
-<img src="plots/initialiser_convergence.png" alt="Weight initialisation convergence" width="85%">
-
-**Weight Distributions**
-
-<img src="plots/weight_distributions.png" alt="Weight distributions before and after training" width="85%">
-
-**Loss Function — F1 Comparison**
-
-<img src="plots/loss_f1_comparison.png" alt="Loss function F1 comparison" width="85%">
-
-**Batch Normalization Dynamics**
-
-<img src="plots/batchnorm_dynamics.png" alt="Batch Normalization training dynamics" width="85%">
-
-**Optimizer Convergence**
-
-<img src="plots/optimiser_convergence.png" alt="Optimizer convergence comparison" width="85%">
-
-**ROC Curves**
-
-<img src="plots/roc_curves.png" alt="ROC curves for selected models" width="85%">
-
-**Final Results Table**
-
-<img src="plots/results_table.png" alt="Final model results table" width="85%">
-
-</div>
-
 ## Results
 
 Fill this table with the **actual test-set results** produced by your notebook after running all experiments.
