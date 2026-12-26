@@ -15,8 +15,26 @@
 </div>
 
 ---
+## 🚀 Live Demo
+
+Try the deployed Adult Income Prediction application:
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://adult-income-ann.streamlit.app/)
+
+🔗 **Live Application:** https://adult-income-ann.streamlit.app/
+
+---
+## Project Overview
+       ↓
+## 🚀 Live Demo          ← ADD HERE
+       ↓
+## Dataset
+       ↓
+## Project Objectives
 
 ## Project Overview
+
+---
 
 This project explores how the main building blocks of deep learning affect an Artificial Neural Network (ANN) on structured tabular data. Using the **Adult Income (Census Income) Dataset**, the model learns from demographic and employment-related features to classify income into two categories:
 
